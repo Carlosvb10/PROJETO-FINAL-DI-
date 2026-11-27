@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estatísticas – Linha de Fundo</title><link rel="icon" href="images/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="wrap"><div class="bar">
+<a class="logo" href="index.html" aria-label="Linha de Fundo, página inicial"><img src="images/logo.svg" alt=""><b>Linha de Fundo</b></a>
+<div class="search"><input type="search" placeholder="Buscar clubes, jogadores e campeonatos" aria-label="Pesquisar"></div>
+<div class="tools" role="group" aria-label="Acessibilidade">
+<button class="btn" onclick="fs(1)" title="Aumentar fonte" aria-label="Aumentar fonte">A+</button>
+<button class="btn" onclick="fs(-1)" title="Diminuir fonte" aria-label="Diminuir fonte">A−</button>
+<button class="btn" onclick="tg('contrast')" title="Alto contraste" aria-label="Alternar alto contraste">◐</button>
+<button class="btn" onclick="tg('theme')" title="Modo claro ou escuro" aria-label="Alternar modo claro ou escuro">☀</button>
+<button class="btn" title="Acessibilidade" aria-label="Menu de acessibilidade">♿</button></div>
+<a class="btn pri" href="login.html">Entrar</a>
+<button class="btn" id="menu" onclick="menu()" aria-expanded="false" aria-controls="navlist">☰ Menu</button></div>
+<nav aria-label="Principal"><ul id="navlist"><li><a href="index.html">Início</a></li><li><a href="jogos.html">Jogos</a></li><li><a href="clubes.html">Clubes</a></li><li><a href="jogadores.html">Jogadores</a></li><li><a href="campeonatos.html">Campeonatos</a></li><li><a href="estatisticas.html" class=on aria-current=page>Estatísticas</a></li></ul></nav></div></header>
+<main id="conteudo" tabindex="-1"><div class="wrap"><h1>Estatísticas e comparações</h1><h2 style="margin-top:0">Comparar dois jogadores</h2>
+<div class="two"><div><label for="s1" class="muted">Jogador 1</label><select id="s1"></select></div><div><label for="s2" class="muted">Jogador 2</label><select id="s2"></select></div></div>
+<div class="two" style="margin-top:1rem"><div class="card"><div class="cv"><canvas id="c1" role="img" aria-label="Gráfico de barras comparando dois jogadores"></canvas></div></div>
+<div class="card"><table style="min-width:0"><thead><tr><th id="na"></th><th>Estatística</th><th id="nb"></th></tr></thead><tbody id="cmpt"></tbody></table></div></div>
+<h2>Participações em gols</h2><div class="card"><div class="cv"><canvas id="c2" role="img" aria-label="Ranking de participações em gols"></canvas></div></div>
+<h2>Estatísticas gerais dos jogadores</h2><div class="tw"><table><thead><tr><th>#</th><th class="l">Jogador</th><th>Partidas</th><th>Gols</th><th>Assist.</th><th>Final.</th><th>Part. em gols</th></tr></thead><tbody id="topstats"></tbody></table></div></div></main>
+<footer><div class="wrap fg"><div><a class="logo" href="index.html"><img src="images/logo.svg" alt=""><b>Linha de Fundo</b></a><p class="muted">Protótipo acadêmico de interface. Todos os dados são demonstrativos e não representam resultados oficiais.</p></div>
+<div><h3>Plataforma</h3><ul><li><a href="jogos.html">Jogos</a></li><li><a href="clubes.html">Clubes</a></li><li><a href="jogadores.html">Jogadores</a></li><li><a href="campeonatos.html">Campeonatos</a></li><li><a href="estatisticas.html">Estatísticas</a></li></ul></div>
+<div><h3>Conta</h3><ul><li><a href="login.html">Entrar</a></li><li><a href="cadastro.html">Criar conta</a></li></ul><p class="muted">© 2026 Linha de Fundo</p></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script><script src="js/data.js"></script><script src="js/main.js"></script></body></html>
